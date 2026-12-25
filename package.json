@@ -18,9 +18,10 @@
   "devDependencies": {
     "@types/chrome": "0.2.5",
     "typescript": "7.0.2",
-    "vite": "8.2.4"
+    "vite": "8.2.6"
   },
   "overrides": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "tar": "^8.0.2"
   }
 }
